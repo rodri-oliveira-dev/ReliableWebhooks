@@ -20,6 +20,12 @@ updates:
 
   - package-ecosystem: "dotnet-sdk"
     directory: "/"
+    # Keep the .NET 10 SDK channel until a coordinated migration; patches remain eligible.
+    ignore:
+      - dependency-name: "dotnet-sdk"
+        update-types:
+          - "version-update:semver-major"
+          - "version-update:semver-minor"
     patterns:
       - "*"
     multi-ecosystem-group: "weekly-dependencies"
