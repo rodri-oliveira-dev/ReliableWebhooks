@@ -45,7 +45,7 @@ jobs:
           global-json-file: global.json
 
       - name: Inicializar CodeQL
-        uses: github/codeql-action/init@776237d428f23fefc3d9e0fe1962921cbcd53e17 # v4
+        uses: github/codeql-action/init@7bac640ac6f64ac363059485c29a32930e1abf66 # v4
         with:
           languages: csharp
           build-mode: manual
@@ -58,6 +58,6 @@ jobs:
         run: dotnet build ReliableWebhooks.slnx --configuration Release --no-restore
 
       - name: Executar análise CodeQL
-        uses: github/codeql-action/analyze@776237d428f23fefc3d9e0fe1962921cbcd53e17 # v4
+        uses: github/codeql-action/analyze@7bac640ac6f64ac363059485c29a32930e1abf66 # v4
         with:
           category: '/language:csharp'
